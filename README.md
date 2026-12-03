@@ -168,3 +168,8 @@ npm run dev
 
 ## 📄 Lisensi
 Proyek ini dibuat untuk keperluan portofolio edukasi kognitif dan pengembangan aplikasi fullstack modern. Bebas dikembangkan dan dimodifikasi.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
